@@ -11,6 +11,10 @@ Nexus is a professional, real-time collaborative workspace built with the latest
 - **Database/ORM**: [Drizzle ORM](https://orm.drizzle.team/) with [PostgreSQL](https://www.postgresql.org/) (via Supabase)
 - **Styling**: [Tailwind CSS](https://tailwindcss.com/) & [Lucide React](https://lucide.dev/)
 
+## 🔗 Live Demo
+
+**[View Nexus Live Demo](https://nexus-3yxo.vercel.app/)**
+
 ## ✨ Key Features
 
 - **Real-time Editing**: Multiple users can edit the same document at the same time using CRDTs (Conflict-free Replicated Data Types).
